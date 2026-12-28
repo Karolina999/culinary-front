@@ -12,7 +12,7 @@ The data comes from a REST API that I also wrote for the thesis: [CulinaryRep](h
 - A day planner with five meals, filled with recipes or individual products
 - A shopping list made from the planned day in one click
 - Adding and editing recipes with ingredients, steps and photos
-- Accounts, favourite recipes and reviews
+- Accounts, favorite recipes and reviews
 
 ## Screenshots
 
