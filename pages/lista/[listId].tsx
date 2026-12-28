@@ -100,8 +100,8 @@ const Lista = ({ listId }: ListaProps) => {
             p.ingredient?.name
               ?.toLowerCase()
               .includes(globalFilter.toLowerCase()) ||
-            IngredientCategory[p.ingredient?.ingredientCategory ?? -1]
-              ?.toLowerCase()
+            IngredientCategory[p.ingredient?.ingredientCategory]
+              .toLowerCase()
               .includes(globalFilter.toLowerCase())
         )
       );
@@ -183,7 +183,10 @@ const Lista = ({ listId }: ListaProps) => {
 
   const onInputChange = (value: any, name: any) => {
     const val = value || "";
-    setProduct({ ...product, [name]: val });
+    let _product = { ...product };
+    _product[`${name}`] = val;
+
+    setProduct(_product);
   };
 
   const editProduct = (product: any) => {

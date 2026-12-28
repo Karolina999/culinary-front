@@ -90,7 +90,7 @@ const Filtr = ({
               options={Level.map((c, index) => {
                 return { label: c, value: index.toString() };
               })}
-              placeholder="np. Łatwy"
+              placeholder="np. Ławty"
               handleChange={(values: string[]) => setLevels(values)}
             />
           </Form.Group>
