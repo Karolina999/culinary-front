@@ -139,7 +139,10 @@ const Listy = () => {
 
   const onInputChange = (e: any, title: any) => {
     const val = (e.target && e.target.value) || "";
-    setList({ ...list, [title]: val });
+    let _list = { ...list };
+    _list[`${title}`] = val;
+
+    setList(_list);
   };
 
   const leftToolbarTemplate = () => {

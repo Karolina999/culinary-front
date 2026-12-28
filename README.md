@@ -61,10 +61,10 @@ Open http://localhost:3000. A new database is empty, so ingredients have to be a
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Starts the development server |
-| `npm run build` | Builds the production version; the backend has to be running |
-| `npm start` | Starts the production version |
 | `npm run lint` | Runs ESLint |
 | `npm run generate-api` | Generates types from the running backend |
+
+The project is kept as it was handed in and runs in development mode. The production build (`npm run build`) currently stops on lint and type errors.
 
 ## Structure
 

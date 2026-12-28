@@ -14,7 +14,6 @@ const PopularRecipes = ({ popularRecipes }: PopularRecipesProps) => {
       <Row>
         {popularRecipes.map((recipe) => (
           <Col
-            key={recipe.id}
             md={6}
             lg={4}
             xl={3}
