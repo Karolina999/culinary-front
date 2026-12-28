@@ -45,7 +45,7 @@ const FirstValue = ({ handleChange, values, errors }: FirstValueProps) => {
           options={Level.map((c, index) => {
             return { label: c, value: index.toString() };
           })}
-          placeholder="np. Ławty"
+          placeholder="np. Łatwy"
           name="level"
           error={!!errors.level}
           value={values.level}

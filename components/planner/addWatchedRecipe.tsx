@@ -16,7 +16,7 @@ interface AddWatchedRecipeProps {
   addMeal: any;
 }
 
-const addWatchedRecipe = ({
+const AddWatchedRecipe = ({
   plannerId,
   setIsOpen,
   mealType,
@@ -149,4 +149,4 @@ const addWatchedRecipe = ({
   );
 };
 
-export default addWatchedRecipe;
+export default AddWatchedRecipe;
