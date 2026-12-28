@@ -552,7 +552,7 @@ const Index = () => {
             <Calendar
               value={date}
               onChange={(e) => {
-                let calendarDate = new Date(e.value);
+                let calendarDate = new Date(e.value as Date);
                 calendarDate.setMinutes(calendarDate.getMinutes() + 90);
                 setDate(calendarDate);
                 setIsCalendarOpen(false);

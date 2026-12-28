@@ -177,7 +177,7 @@ const Ustawienia = () => {
                             isInvalid={!!errors.firstName}
                           />
                           <Form.Control.Feedback type="invalid">
-                            {errors.firstName}
+                            {errors.firstName as string}
                           </Form.Control.Feedback>
                         </Form.Group>
                         <Form.Group className="mb-2">
@@ -190,7 +190,7 @@ const Ustawienia = () => {
                             isInvalid={!!errors.lastName}
                           />
                           <Form.Control.Feedback type="invalid">
-                            {errors.lastName}
+                            {errors.lastName as string}
                           </Form.Control.Feedback>
                         </Form.Group>
                         <small className="text-danger">{dataError}</small>
@@ -308,7 +308,7 @@ const Ustawienia = () => {
                             isInvalid={!!errors.email}
                           />
                           <Form.Control.Feedback type="invalid">
-                            {errors.email}
+                            {errors.email as string}
                           </Form.Control.Feedback>
                         </Form.Group>
                         <small className="text-danger">{emailError}</small>

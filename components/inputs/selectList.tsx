@@ -31,9 +31,7 @@ const SelectList = ({
     setSelectedOption(e?.value);
     name
       ? formik.setFieldValue(name, e?.value)
-      : onChange && e
-      ? onChange(e.value)
-      : onChange("");
+      : onChange?.(e ? e.value : "");
   }
   const style = {
     control: () => ({

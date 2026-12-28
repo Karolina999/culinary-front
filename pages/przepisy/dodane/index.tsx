@@ -3,7 +3,7 @@ import { Col, Row, Container, Button, Spinner } from "react-bootstrap";
 import RecipeCard from "../../../components/recipe/recipeCard";
 import { getUserRecipes } from "../../../services/user";
 
-const index = () => {
+const AddedRecipes = () => {
   const [recipes, setRecipes] = useState([]);
   const [loading, setLoading] = useState(true);
   useEffect(() => {
@@ -67,4 +67,4 @@ const index = () => {
   );
 };
 
-export default index;
+export default AddedRecipes;
