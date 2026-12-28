@@ -4,7 +4,7 @@ A web application for planning meals, sharing recipes and making shopping lists.
 
 The data comes from a REST API that I also wrote for the thesis: [CulinaryRep](https://github.com/Karolina999/CulinaryRep).
 
-![A recipe with ingredients, steps and a rating](docs/screenshots/recipe.webp)
+![Home page of the application](docs/screenshots/home.webp)
 
 ## Features
 
@@ -14,9 +14,19 @@ The data comes from a REST API that I also wrote for the thesis: [CulinaryRep](h
 - Adding and editing recipes with ingredients, steps and photos
 - Accounts, favourite recipes and reviews
 
-| Searching for recipes | Adding a recipe | Shopping lists |
-| --- | --- | --- |
-| ![Search results with filters](docs/screenshots/search.webp) | ![Recipe form](docs/screenshots/recipe-form.webp) | ![Saved shopping lists](docs/screenshots/shopping-lists.webp) |
+## Screenshots
+
+| A recipe | Searching for recipes |
+| --- | --- |
+| ![A recipe with ingredients, steps and a rating](docs/screenshots/recipe.webp) | ![Recipe search with filters](docs/screenshots/search.webp) |
+
+| Adding a recipe | A shopping list |
+| --- | --- |
+| ![Form for adding a recipe](docs/screenshots/recipe-form.webp) | ![Products on a shopping list](docs/screenshots/shopping-list.webp) |
+
+On a phone:
+
+![A recipe, registration and the recipe form on a phone](docs/screenshots/phone.webp)
 
 ## Tech stack
 
